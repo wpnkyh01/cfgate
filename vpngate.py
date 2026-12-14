@@ -51,7 +51,7 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = "https://tydingyue001.xhdmd.dpdns.org/all.txt"
+DEFAULT_OPTIMAL_API = "https://tydingyue001.xhdmd.dpdns.org/hk.txt","https://tydingyue001.xhdmd.dpdns.org/jp.txt","https://tydingyue001.xhdmd.dpdns.org/sg.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
